@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.stickynotes.NoteController"
+      spacing="5" style="-fx-background-color: #fff59d; -fx-padding: 10;">
+
+    <TextArea fx:id="noteTextArea"
+              wrapText="true"
+              style="-fx-background-color: #fff59d; -fx-font-size: 14px;"/>
+
+    <Button fx:id="closeButton"
+            text="Close"
+            style="-fx-background-color: #f44336; -fx-text-fill: white;"/>
+</VBox>

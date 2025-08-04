@@ -1,0 +1,58 @@
+/* Modern + Note Button - Refined */
+.add-button {
+    -fx-background-color: linear-gradient(to bottom, #FFD54F 0%, #FFC107 100%);
+    -fx-text-fill: #000000;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5px;
+    -fx-border-color: rgba(0,0,0,0.1);
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 6, 0, 0, 1);
+    -fx-cursor: hand;
+    -fx-padding: 8px 15px;
+}
+
+/* Exit Button - Modern Danger Style */
+.exit-button {
+    -fx-background-color: #db340f;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-font-size: 14px;
+    -fx-border-color: rgba(0,0,0,0.1);
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 6, 0, 0, 1);
+    -fx-cursor: hand;
+    -fx-padding: 8px 15px;
+}
+
+/* Hover states */
+.add-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #FFC107 0%, #FFB300 100%);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
+
+.exit-button:hover {
+    -fx-background-color: #f04124;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
+
+/* Pressed states */
+.add-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #FFB300 0%, #FFA000 100%);
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+    -fx-padding: 9px 15px 7px 15px;
+}
+
+.exit-button:pressed {
+    -fx-background-color: #c62f10;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+    -fx-padding: 9px 15px 7px 15px;
+}
+
+/* Focus states */
+.add-button:focused, .exit-button:focused {
+    -fx-border-color: rgba(0,0,0,0.3);
+    -fx-border-width: 1.5px;
+}
